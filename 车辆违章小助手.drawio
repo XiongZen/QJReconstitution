@@ -4,6 +4,63 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-3" edge="1" parent="1" source="a1Bb5DFIvzjtA67VXsuV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="a1Bb5DFIvzjtA67VXsuV-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-5" edge="1" parent="1" source="a1Bb5DFIvzjtA67VXsuV-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="a1Bb5DFIvzjtA67VXsuV-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-2" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;verticalAlign=top;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;strokeWidth=1;" value="获取交管平台二维码" vertex="1">
+          <mxGeometry height="60" width="120" x="145" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-7" edge="1" parent="1" source="a1Bb5DFIvzjtA67VXsuV-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="a1Bb5DFIvzjtA67VXsuV-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-4" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="扫码登录" vertex="1">
+          <mxGeometry height="60" width="120" x="385" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-9" edge="1" parent="1" source="a1Bb5DFIvzjtA67VXsuV-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="a1Bb5DFIvzjtA67VXsuV-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-6" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="扫码状态获取" vertex="1">
+          <mxGeometry height="60" width="120" x="625" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-13" edge="1" parent="1" source="a1Bb5DFIvzjtA67VXsuV-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="a1Bb5DFIvzjtA67VXsuV-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-8" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="获取交管单位" vertex="1">
+          <mxGeometry height="60" width="120" x="625" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-15" edge="1" parent="1" source="a1Bb5DFIvzjtA67VXsuV-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="a1Bb5DFIvzjtA67VXsuV-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-12" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="登录单位获取ticket" vertex="1">
+          <mxGeometry height="60" width="120" x="385" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-17" edge="1" parent="1" source="a1Bb5DFIvzjtA67VXsuV-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="a1Bb5DFIvzjtA67VXsuV-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-14" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="选定单位获取车辆列表" vertex="1">
+          <mxGeometry height="60" width="120" x="145" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-19" edge="1" parent="1" source="a1Bb5DFIvzjtA67VXsuV-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="a1Bb5DFIvzjtA67VXsuV-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-16" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="循环车辆列表获取车辆违法信息" vertex="1">
+          <mxGeometry height="60" width="120" x="145" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-21" edge="1" parent="1" source="a1Bb5DFIvzjtA67VXsuV-18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="a1Bb5DFIvzjtA67VXsuV-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-18" parent="1" style="whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="循环车辆违法信息获取违法记分（图片）" vertex="1">
+          <mxGeometry height="60" width="120" x="385" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="a1Bb5DFIvzjtA67VXsuV-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fontSize=13;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;strokeWidth=1;" value="end" vertex="1">
+          <mxGeometry height="80" width="80" x="645" y="470" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
